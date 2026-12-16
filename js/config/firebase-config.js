@@ -5,12 +5,12 @@ import { getAuth } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-aut
 export const USE_FIREBASE = true;
 
 export const firebaseConfig = {
-  apiKey: "AIzaSyA1-y_hL7uXYK4mxyEuc3pIYFMrs4Pnhg0",
-  authDomain: "erp-v223.firebaseapp.com",
-  projectId: "erp-v223",
-  storageBucket: "erp-v223.firebasestorage.app",
-  messagingSenderId: "251757232908",
-  appId: "1:251757232908:web:835e811fc01e15563fff29"
+  apiKey: "AIzaSyAh4Jd5mRdVtJC_xtdm29dX_0fH8OAiRjM",
+  authDomain: "erp-223.firebaseapp.com",
+  projectId: "erp-223",
+  storageBucket: "erp-223.firebasestorage.app",
+  messagingSenderId: "927611288796",
+  appId: "1:927611288796:web:1d1323cefac1c793918819"
 };
 
 let app = null, firestore = null, auth = null;
